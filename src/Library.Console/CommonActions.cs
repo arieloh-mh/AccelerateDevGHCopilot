@@ -10,4 +10,5 @@ public enum CommonActions
     RenewPatronMembership = 8,
     ReturnLoanedBook = 16,
     ExtendLoanedBook = 32
+    , SearchBooks = 64
 }
